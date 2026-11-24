@@ -1,0 +1,42 @@
+[
+  {
+    "path": "reports/Vertiv_Equity_Pitch.pdf",
+    "sha256": "cf1f1def184100e08a5cc99af290782926d22dd019de7d3af06c0e0df9e9ae21",
+    "size": 245179
+  },
+  {
+    "path": "reports/Vertiv_Equity_Pitch.pptx",
+    "sha256": "3231ca12cf4b32d4ec7d33fed1ffe6049ff3731af4241c0be8bf4f19e5758706",
+    "size": 53139
+  },
+  {
+    "path": "reports/Vertiv_Equity_Research.docx",
+    "sha256": "400631611f7fc759c027ba092e0c783429c87a151cbcb80ed55a27eb29e78022",
+    "size": 59446
+  },
+  {
+    "path": "reports/Vertiv_Equity_Research.pdf",
+    "sha256": "f6bc5e589cbc28d26ae649a71fea7491a22cf9d456baf7d4ba77e737dfdb024e",
+    "size": 469143
+  },
+  {
+    "path": "reports/Vertiv_Financial_Model.xlsx",
+    "sha256": "bb248b3bd003d0e90acd236e13cb9dc4c7696137a533aba9adb369ec71c67dd2",
+    "size": 50533
+  },
+  {
+    "path": "versions/original/VRT_Equity_Research_Report.docx",
+    "sha256": "5c6689102589c23b6f91b3889f0b524600d164af6f95fb294327d61ab132dff6",
+    "size": 54413
+  },
+  {
+    "path": "versions/original/VRT_Equity_Research_Report.md",
+    "sha256": "33a6b7ce959671eeacdbded5c75a76eb081b81ef0a6e044ef0b7e29f3619ce90",
+    "size": 34030
+  },
+  {
+    "path": "versions/original/VRT_Financial_Model.xlsx",
+    "sha256": "baefb972845867db129ed5674bcbb43fe683c00dbaf61a832854b9a4821f2cbf",
+    "size": 47491
+  }
+]
