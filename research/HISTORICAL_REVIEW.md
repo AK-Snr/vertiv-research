@@ -42,3 +42,9 @@ The historical `versions/original/VRT_Financial_Model.xlsx` was recovered as a b
 In a disposable in-memory copy, a reduction of Assumptions!B16 terminal growth by one percentage point decreased the twelve-month DCF value per share and the blended target, as expected. Restoring the original input reproduced the original DCF and blended target. No alternative scenario value was substituted into the historical report or model.
 
 The original file was never exported or saved. The original SHA-256 was rechecked and remained unchanged. This is a fresh computational verification of the historical edition, not the later presentation workbook, full Excel compatibility, independent valuation judgement or primary-source accuracy. The later edition's calculation and the full source/report reconciliation remain outstanding.
+
+## Workbook edition parity — 26 November 2026
+
+Both workbook editions were decoded directly from GitHub. All 1,843 original numeric/Boolean-or-formula cells match the corresponding presentation cells, including all 1,320 original formula cells, by sheet name, address, formula text and cached value. No original such cell was removed or changed. The five added formula cells are Readme!B13:B17, linked respectively to DCF!B20, B27, B28, B30 and B33. This establishes core computational-cell parity with the freshly recalculated historical edition, not identical text, styles, comments, metadata, defined names or a separate execution of the presentation workbook.
+
+Both archived files remain byte-for-byte unchanged.
