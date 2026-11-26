@@ -34,3 +34,11 @@ Remaining: fresh recalculation in a supported spreadsheet engine; cell-level for
 ## Archive integrity — 26 November 2026
 
 All 8 entries in the original `ARCHIVE_MANIFEST.json` were fetched as base64 from the audited starting commit, decoded to bytes, and compared against the manifest's SHA-256 digest and size. The SHA-256 implementation passed the standard ASCII "abc" known-answer test before use. 8/8 entries matched both digest and size. This verifies byte preservation relative to the recorded manifest, not authorship, factual accuracy, or visual quality. No archived file or manifest was edited.
+
+## Fresh historical workbook calculation — 26 November 2026
+
+The historical `versions/original/VRT_Financial_Model.xlsx` was recovered as a byte-identical copy from the owner's Library. SHA-256 `baefb972845867db129ed5674bcbb43fe683c00dbaf61a832854b9a4821f2cbf` and Git blob SHA-1 `98b092266f7300181513314cae56ab8802242f56` match the audited GitHub artifact. This exact copy was imported into an isolated spreadsheet engine (artifact_tool), and `workbook.recalculate()` was called. All 1,320 stored formula results were comparable and reproduced: numeric tolerance absolute 1e-8 + relative 1e-9, exact match for comparable text/Boolean results. No cached formula error or mismatch was detected in the comparison. All 23 numeric mechanical checks in Checks!B4:B26 were within 1e-8 of zero (maximum absolute residual 1.46e-11).
+
+In a disposable in-memory copy, a reduction of Assumptions!B16 terminal growth by one percentage point decreased the twelve-month DCF value per share and the blended target, as expected. Restoring the original input reproduced the original DCF and blended target. No alternative scenario value was substituted into the historical report or model.
+
+The original file was never exported or saved. The original SHA-256 was rechecked and remained unchanged. This is a fresh computational verification of the historical edition, not the later presentation workbook, full Excel compatibility, independent valuation judgement or primary-source accuracy. The later edition's calculation and the full source/report reconciliation remain outstanding.
