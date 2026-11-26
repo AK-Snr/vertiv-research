@@ -48,3 +48,7 @@ The original file was never exported or saved. The original SHA-256 was rechecke
 Both workbook editions were decoded directly from GitHub. All 1,843 original numeric/Boolean-or-formula cells match the corresponding presentation cells, including all 1,320 original formula cells, by sheet name, address, formula text and cached value. No original such cell was removed or changed. The five added formula cells are Readme!B13:B17, linked respectively to DCF!B20, B27, B28, B30 and B33. This establishes core computational-cell parity with the freshly recalculated historical edition, not identical text, styles, comments, metadata, defined names or a separate execution of the presentation workbook.
 
 Both archived files remain byte-for-byte unchanged.
+
+## Selected historical source reconciliation — 26 November 2026
+
+The [Vertiv Form 10-Q for 30 June 2026](https://www.sec.gov/Archives/edgar/data/1674101/000162828026050609/vrt-20260630.htm) supports the historical workbook's Assumptions!B7:B9 cash and equivalents ($2,810.6m), short-term investments ($300m) and long-term debt net ($2,939.8m). Net carrying debt must be distinguished from gross principal, current maturities and other definitions of enterprise-value debt. This is a selected source check, not confirmation of all historical inputs, forecast assumptions or fair value. No subsequent information or numerical changes were introduced.
