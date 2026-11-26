@@ -1,0 +1,32 @@
+{
+  "original": {
+    "price": 242.78,
+    "target": 240,
+    "dcf_12m": 179.91,
+    "earnings_12m": 329.41,
+    "dcf_weight": 0.6,
+    "fy26_revenue_m": 14000,
+    "fy26_adj_ebit_m": 3325,
+    "fy26_adj_eps": 6.7,
+    "fy26_fcf_m": 2520,
+    "fy27_adj_eps": 8.87
+  },
+  "new": {
+    "close": 173.37,
+    "q3_sales_m": 4313,
+    "q3_gaap_ebit_m": 984,
+    "q3_adj_ebit_m": 1087,
+    "q3_ocf_m": 794,
+    "q3_adj_fcf_m": 652,
+    "fy26_revenue_low_m": 14450,
+    "fy26_revenue_high_m": 14850,
+    "fy26_adj_ebit_low_m": 3475,
+    "fy26_adj_ebit_high_m": 3555,
+    "fy26_adj_eps_low": 7.1,
+    "fy26_adj_eps_high": 7.2,
+    "fy26_adj_fcf_low_m": 2600,
+    "fy26_adj_fcf_high_m": 2800,
+    "uig_upfront_cash_m": 1450,
+    "uig_contingent_max_m": 1150
+  }
+}

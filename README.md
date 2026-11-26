@@ -1,20 +1,20 @@
-# Vertiv research
+# Vertiv | Power and thermal infrastructure equity research
 
-Public archive of existing user research files. Published with the owner’s explicit authorisation on 24 November 2026. Archived on 24 November 2026.
+An independent equity research case study evaluating the conversion of data-centre infrastructure demand into sustainable operating profit and free cash flow, and the valuation investors pay for that growth.
 
-Equity research report, financial model and presentation, with an earlier source edition.
+## Research status
 
-## Contents
+The archived analysis is dated **10 October 2026; reference close 9 October**. It is retained as a historical edition, not a live recommendation. Material subsequent disclosures are analysed in the [26 November 2026 research update](research/2026-11-26/RESEARCH_UPDATE.md). The update includes primary-source links, transparent calculations and an explicit record of remaining verification gates. It does not replace the original financial workbook or claim a fully re-underwritten valuation.
 
-`reports/` contains the later located presentation edition. `versions/` preserves distinct earlier/source editions; these can differ in assumptions or conclusions. No edition is represented as independently refreshed or currently verified financial advice.
+## How to review the research
 
-Original files were copied byte for byte, with duplicate content omitted. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
+1. Read the [research update](research/2026-11-26/RESEARCH_UPDATE.md) for the current status and evidence.
+2. Read the [historical research narrative](versions/original/VRT_Equity_Research_Report.md) for the original analytical scope and assumptions.
+3. Inspect the original report, model and presentation files below. Different editions may contain different assumptions; do not mix figures across editions.
+4. Reproduce the new bounded calculation supplement with Node.js: `node research/2026-11-26/model.mjs`. Compare stdout with [results.json](research/2026-11-26/results.json).
+5. Review the [audit coverage and remaining gates](research/2026-11-26/COVERAGE.md) before citing the analysis.
 
-## Access and ownership
-
-The owner authorised public access to these files. Public files can be viewed, downloaded and copied. No open-source licence is granted by this archive. Existing third-party rights remain applicable.
-
-## Files
+## Original deliverables (preserved)
 
 - [reports/Vertiv_Equity_Pitch.pdf](reports/Vertiv_Equity_Pitch.pdf)
 - [reports/Vertiv_Equity_Pitch.pptx](reports/Vertiv_Equity_Pitch.pptx)
@@ -24,3 +24,5 @@ The owner authorised public access to these files. Public files can be viewed, d
 - [versions/original/VRT_Equity_Research_Report.docx](versions/original/VRT_Equity_Research_Report.docx)
 - [versions/original/VRT_Equity_Research_Report.md](versions/original/VRT_Equity_Research_Report.md)
 - [versions/original/VRT_Financial_Model.xlsx](versions/original/VRT_Financial_Model.xlsx)
+
+The [archive manifest](ARCHIVE_MANIFEST.json) records the historical file sizes and SHA-256 hashes. No original binary files have been changed. Current repository visibility is controlled by the owner; the prior archival publication statement is preserved in Git history. No open-source licence is granted by this documentation. Third-party rights remain applicable. Independent research; no investment-bank affiliation or endorsement, investment advice, client mandate or professional audit is represented. This update was produced with AI assistance; personal contributions should be described accurately.
