@@ -8,7 +8,7 @@ Equity research report, financial model and presentation, with an earlier source
 
 `reports/` contains the later located presentation edition. `versions/` preserves distinct earlier/source editions; these can differ in assumptions or conclusions. No edition is represented as independently refreshed or currently verified financial advice.
 
-Original files were copied byte for byte, with duplicate content omitted. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
+Current report and presentation files were reformatted on 27 November 2026. Financial assumptions retain their original research dates. `ARCHIVE_MANIFEST.json` records SHA-256 checksums and file sizes. Local originals are preserved. Research dates and limitations remain as stated in each document.
 
 ## Access and ownership
 
